@@ -6,10 +6,10 @@ Flukebot is a Discord chatbot designed with the ability to talk to multiple peop
 ## Commands
 _Commands are prefixed with ($fb)_
 
-* Help
-* ChangeStatus
-* ClearHistory
-* SaveHistory
+* [Help](https://github.com/EvanSkiStudios/flukebot/wiki/Commands#help)
+* [ChangeStatus](https://github.com/EvanSkiStudios/flukebot/wiki/Commands#changestatus)
+* [ClearHistory](https://github.com/EvanSkiStudios/flukebot/wiki/Commands#clearhistory)
+* [SaveHistory](https://github.com/EvanSkiStudios/flukebot/wiki/Commands#clearhistory)
 
 ## Discord Bot Info
 * Discord API
