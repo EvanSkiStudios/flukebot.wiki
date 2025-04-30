@@ -1,1 +1,13 @@
-gfh
+Flukebot has the ability to save and recall previous messages you have sent him. This is an optional feature and must be opted into.  
+Any messages that Flukebot saves are strictly only used for conversation details and are never shared or sold to any person or 3rd party.
+
+## Message Saving/Collection
+Message history can be opted into by using the [SaveHistory command](https://github.com/EvanSkiStudios/flukebot/wiki/Commands#savehistory)  
+At any time, you can opt out by DM'ing Fluke "Delete History" and your conversation will be deleted.
+
+## User History
+User messages are used to allow Fluke to remember previous conversations and details you have shared with him.   
+By default, this feature will not be active for users and messages will not be saved.  
+
+Fluke has a message cache that keeps a record of messages sent during a session, these messages are not saved and deleted when the session ends.  
+This is used so Fluke does not think every message you send him is the first ever thing you have told him. If message saving is opted into, this will be used to speed up the time it takes to remember the user it is talking to. 
