@@ -20,5 +20,5 @@ _Commands are prefixed with ($fb)_
 * Personality
 
 ## Memory Info
-* Message Saving/Collection
-* User History
+* [Message Saving/Collection](https://github.com/EvanSkiStudios/flukebot/wiki/Memory-Info#message-savingcollection)
+* [User History](https://github.com/EvanSkiStudios/flukebot/wiki/Memory-Info#user-history)
