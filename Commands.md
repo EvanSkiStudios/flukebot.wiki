@@ -66,4 +66,61 @@ def set_activity():
 </details>
 
 ## ClearHistory
+Removes all conversation History between you and Flukebot
+<details>
+	<summary>Code</summary>
+	
+```py
+@client.command(help="Removes all Conversation History between you and FlukeBot")
+async def clearhistory(ctx):
+    print(f"Command issued: clearhistory")
+    user = ctx.author.name
+
+    outcome = convo_delete_history(user)
+    outcome_message = "Unknown Error, Try again later!"
+
+    if outcome == 1:
+        print(f"Deleted Conversation history for {user}")
+        outcome_message = f"Deleted Conversation history for {user}"
+
+    if outcome == -1:
+        print(f"No Conversation history for {user}")
+        outcome_message = f"No Conversation history for {user}"
+
+    await ctx.send(outcome_message)
+```
+
+```py
+def convo_delete_history(username):
+    user_conversation_memory_file = os.path.join(memories_location, f"{username}.json")
+
+    if os.path.exists(user_conversation_memory_file):
+        os.remove(user_conversation_memory_file)
+        return 1
+    else:
+        return -1
+```
+</details>
+
 ## SaveHistory
+Allows messages you send to Fluke to be saved and used to recall information about conversation history.  
+See [Memory Info](https://github.com/EvanSkiStudios/flukebot/wiki/Memory-Info) for more information.
+<details>
+	<summary>Code</summary>
+	
+```py
+@client.command(help="Allows Conversation History between you and FlukeBot to be saved")
+async def savehistory(ctx):
+    print(f"Command issued: SaveHistory")
+    user = ctx.author.id
+
+    information_message = """
+In order to save conversation history I require consent to save your discord messages.
+Only the messages you send to me will be saved and only used to remember details and conversation history.
+Your conversation history is never sold or given to anyone or any 3rd party.
+At any point you can run the command "$fb clearhistory" to remove your conversation history.
+Please send me a DM with "save history" to opt in. or "delete history" to opt out.
+"""
+    await ctx.reply(ctx.author.mention + information_message)
+```
+</details>  
